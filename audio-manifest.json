@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "builtAt": "2026-12-30T16:49:32Z",
+  "packs": [
+    {
+      "id": "es-voice",
+      "lang": "es",
+      "title": "西语离线角色语音包",
+      "description": "包含 Mateo / Paula / Lucía 全部剧情对话与每日轻读（共 62 条，Gemini HD 离线播放）。",
+      "version": "b9efbbd2ab92",
+      "clipCount": 62,
+      "bytes": 1183582,
+      "sha256": "b9efbbd2ab92633e3e545002faeaac75431065f06f2a7a879497527646b6302e",
+      "url": "es-voice-b9efbbd2ab92.ltaudio",
+      "voices": {
+        "es-mateo": "Mateo · Gemini HD (Charon)",
+        "es-paula": "Paula · Gemini HD (Aoede)",
+        "es-lucia": "Lucía · Gemini HD (Kore)",
+        "default": "词典与轻读 · Gemini HD (Leda)"
+      }
+    },
+    {
+      "id": "ja-voice",
+      "lang": "ja",
+      "title": "日语离线角色语音包",
+      "description": "包含 レン / ハル / ミサキ 全部剧情对话与每日轻读（共 45 条，Gemini HD 离线播放）。",
+      "version": "304b112f675c",
+      "clipCount": 45,
+      "bytes": 843389,
+      "sha256": "304b112f675c6a41ff8935aa82c656f78d74c91e8b53eee94a9da29ccd95c89c",
+      "url": "ja-voice-304b112f675c.ltaudio",
+      "voices": {
+        "ja-ren": "レン · Gemini HD (Fenrir)",
+        "ja-haru": "ハル · Gemini HD (Charon)",
+        "ja-misaki": "ミサキ · Gemini HD (Aoede)",
+        "default": "词典与轻读 · Gemini HD (Kore)"
+      }
+    }
+  ]
+}
