@@ -1,0 +1,30 @@
+{
+  "builtAt": "2026-12-30T06:49:43Z",
+  "es": {
+    "total": 35941,
+    "forms": 530968,
+    "withZh": 26789,
+    "withEn": 35941,
+    "withNative": 31674,
+    "withEtymParts": 14377,
+    "withConj": 7196,
+    "coreBytes": 677340,
+    "dailyBytes": 3630310,
+    "fullBytes": 10093608
+  },
+  "ja": {
+    "total": 47091,
+    "forms": 28740,
+    "withZh": 36058,
+    "withEn": 47086,
+    "withNative": 40734,
+    "withPitch": 34347,
+    "withAlts": 1444,
+    "withTransitivityPair": 238,
+    "withFalseFriend": 115,
+    "withEtymParts": 39077,
+    "coreBytes": 398230,
+    "dailyBytes": 3859074,
+    "fullBytes": 9579916
+  }
+}
