@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "builtAt": "2026-12-30T16:49:32Z",
+  "builtAt": "2026-12-31T20:01:25Z",
   "packs": [
     {
       "id": "es-voice",
       "lang": "es",
       "title": "西语离线角色语音包",
       "description": "包含 Mateo / Paula / Lucía 全部剧情对话与每日轻读（共 62 条，Gemini HD 离线播放）。",
-      "version": "b9efbbd2ab92",
+      "version": "d79d0a5a7337",
       "clipCount": 62,
-      "bytes": 1183582,
-      "sha256": "b9efbbd2ab92633e3e545002faeaac75431065f06f2a7a879497527646b6302e",
-      "url": "es-voice-b9efbbd2ab92.ltaudio",
+      "bytes": 1136810,
+      "sha256": "d79d0a5a7337a4bfd18a001d25b0da35e865475de472a498b50eada1f9f5cc93",
+      "url": "es-voice-d79d0a5a7337.ltaudio",
       "voices": {
-        "es-mateo": "Mateo · Gemini HD (Charon)",
-        "es-paula": "Paula · Gemini HD (Aoede)",
-        "es-lucia": "Lucía · Gemini HD (Kore)",
-        "default": "词典与轻读 · Gemini HD (Leda)"
+        "es-mateo": "Mateo · 马德里男声 (Umbriel)",
+        "es-paula": "Paula · 马德里温柔女声 (Sulafat)",
+        "es-lucia": "Lucía · 巴塞罗那轻快女声 (Zephyr)",
+        "default": "轻读与对话 · 西班牙本土口音 (Callirrhoe)"
       }
     },
     {
@@ -24,16 +24,16 @@
       "lang": "ja",
       "title": "日语离线角色语音包",
       "description": "包含 レン / ハル / ミサキ 全部剧情对话与每日轻读（共 45 条，Gemini HD 离线播放）。",
-      "version": "304b112f675c",
+      "version": "5fbde966a3d8",
       "clipCount": 45,
-      "bytes": 843389,
-      "sha256": "304b112f675c6a41ff8935aa82c656f78d74c91e8b53eee94a9da29ccd95c89c",
-      "url": "ja-voice-304b112f675c.ltaudio",
+      "bytes": 887606,
+      "sha256": "5fbde966a3d8fca57b01e4477b934d943bf3e7fd3a9711e1f7cc02fc1031a722",
+      "url": "ja-voice-5fbde966a3d8.ltaudio",
       "voices": {
-        "ja-ren": "レン · Gemini HD (Fenrir)",
-        "ja-haru": "ハル · Gemini HD (Charon)",
-        "ja-misaki": "ミサキ · Gemini HD (Aoede)",
-        "default": "词典与轻读 · Gemini HD (Kore)"
+        "ja-ren": "レン · 高円寺随性男声 (Puck)",
+        "ja-haru": "ハル · 下北泽温和男声 (Achird)",
+        "ja-misaki": "ミサキ · 沉稳亲切女声 (Despina)",
+        "default": "轻读与对话 · 东京标准语 (Vindemiatrix)"
       }
     }
   ]
