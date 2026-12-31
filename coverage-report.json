@@ -1,16 +1,16 @@
 {
-  "builtAt": "2026-12-30T06:49:43Z",
+  "builtAt": "2026-12-31T21:29:50Z",
   "es": {
-    "total": 35941,
+    "total": 37109,
     "forms": 530968,
-    "withZh": 26789,
-    "withEn": 35941,
-    "withNative": 31674,
-    "withEtymParts": 14377,
-    "withConj": 7196,
-    "coreBytes": 677340,
-    "dailyBytes": 3630310,
-    "fullBytes": 10093608
+    "withZh": 27066,
+    "withEn": 37109,
+    "withNative": 32705,
+    "withEtymParts": 15531,
+    "withConj": 7206,
+    "coreBytes": 728926,
+    "dailyBytes": 3673477,
+    "fullBytes": 10301695
   },
   "ja": {
     "total": 47091,
@@ -23,8 +23,8 @@
     "withTransitivityPair": 238,
     "withFalseFriend": 115,
     "withEtymParts": 39077,
-    "coreBytes": 398230,
-    "dailyBytes": 3859074,
-    "fullBytes": 9579916
+    "coreBytes": 397934,
+    "dailyBytes": 3858802,
+    "fullBytes": 9579915
   }
 }

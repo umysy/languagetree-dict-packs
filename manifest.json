@@ -1,32 +1,32 @@
 {
   "version": 3,
-  "builtAt": "2026-12-30T06:49:43Z",
+  "builtAt": "2026-12-31T21:29:50Z",
   "packs": [
     {
       "id": "es-daily",
       "lang": "es",
       "tier": "daily",
       "title": "西语日常学习版",
-      "description": "约 1 万日常/考试高频词、完整三语释义、词根词缀与无损动词变位表。",
-      "entryCount": 10000,
-      "formCount": 165956,
-      "bytes": 3630310,
-      "sha256": "57cf169a0f649a3c1bb7c6e5cf2b324e9dea561d7a8b61a229124ebff6ce7665",
-      "url": "es-daily-57cf169a0f64.ltdict",
-      "version": "57cf169a0f64"
+      "description": "约 1 万日常/考试高频词、常用固定短语、完整三语释义、词根词缀与无损动词变位表。",
+      "entryCount": 10213,
+      "formCount": 166065,
+      "bytes": 3673477,
+      "sha256": "14086783153809225cae09f026b7ee3eccfc277b8040daf47d3965527b264780",
+      "url": "es-daily-140867831538.ltdict",
+      "version": "140867831538"
     },
     {
       "id": "es-full",
       "lang": "es",
       "tier": "full",
       "title": "西语完整离线版",
-      "description": "全部 3.5 万+ 词条与 53 万+ 变位反查，覆盖日常、DELE 考试与新闻阅读。",
-      "entryCount": 35941,
+      "description": "37,109 个词条与固定短语、530,968 个变位反查，覆盖日常、DELE 考试与新闻阅读。",
+      "entryCount": 37109,
       "formCount": 530968,
-      "bytes": 10093608,
-      "sha256": "d495f38dfd6a2c6289f56195cacb8b05d16788d503d08b1543ba7c71505e1d15",
-      "url": "es-full-d495f38dfd6a.ltdict",
-      "version": "d495f38dfd6a"
+      "bytes": 10301695,
+      "sha256": "4fb038dd7d3ff2129eb78b4e1cdeabe8f28fc00766d1407e01d72b6ac91ba17b",
+      "url": "es-full-4fb038dd7d3f.ltdict",
+      "version": "4fb038dd7d3f"
     },
     {
       "id": "ja-daily",
@@ -36,10 +36,10 @@
       "description": "16,534 个日常/JLPT 高频词、东京音调、自他动词与三语释义。",
       "entryCount": 16534,
       "formCount": 12077,
-      "bytes": 3859074,
-      "sha256": "ff7cfe5d20cea5530c5b6aa8ebe09c601f6de0ac566ebd904310a13261dbedf7",
-      "url": "ja-daily-ff7cfe5d20ce.ltdict",
-      "version": "ff7cfe5d20ce"
+      "bytes": 3858802,
+      "sha256": "02facc54e3a775c1af588c16b94fe219a9b387a52fe15b47212b35af41846c67",
+      "url": "ja-daily-02facc54e3a7.ltdict",
+      "version": "02facc54e3a7"
     },
     {
       "id": "ja-full",
@@ -49,10 +49,10 @@
       "description": "全部 47,091 词条（JMdict 日常/新闻/外来语 + Kanjium 音调 + 维基词典 + KANJIDIC2）。",
       "entryCount": 47091,
       "formCount": 28740,
-      "bytes": 9579916,
-      "sha256": "006d54b1cfc7ec997affd6961594e81c5ad07dcb7c35d35654791e7809dbdf98",
-      "url": "ja-full-006d54b1cfc7.ltdict",
-      "version": "006d54b1cfc7"
+      "bytes": 9579915,
+      "sha256": "d6ff1f38d1befd212f6d653cdcf7986ad303b56488b729570b3ea33106ada37c",
+      "url": "ja-full-d6ff1f38d1be.ltdict",
+      "version": "d6ff1f38d1be"
     }
   ]
 }
